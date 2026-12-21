@@ -9,7 +9,7 @@ vdf_name="film-shelf-controller.vdf"
 
 mkdir -p "$dest" "$menu"
 if [ "$src" != "$dest" ]; then
-  cp "$src/app.py" "$src/run.sh" "$src/input.conf" "$src/README.txt" "$src/install.sh" "$src/uninstall.sh" "$dest/"
+  cp "$src/app.py" "$src/run.sh" "$src/input.conf" "$src/readme.md" "$src/install.sh" "$src/uninstall.sh" "$dest/"
   if [ -f "$src/$vdf_name" ]; then
     cp "$src/$vdf_name" "$dest/"
   fi
