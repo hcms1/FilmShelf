@@ -1,0 +1,206 @@
+"controller_mappings"
+{
+	"version"		"3"
+	"revision"		"1"
+	"title"		"Film Shelf (Keyboard Controls)"
+	"description"		"D-pad = Arrows, A = Enter, B = Escape, L1 = F1, R1 = F2, Y = F4"
+	"actions"
+	{
+		"Default"
+		{
+			"title"		"Film Shelf"
+			"legacy_set"		"1"
+		}
+	}
+	"group"
+	{
+		"id"		"1"
+		"mode"		"four_buttons"
+		"inputs"
+		{
+			"button_A"
+			{
+				"activators"
+				{
+					"FullPress"
+					{
+						"bindings"
+						{
+							"binding"		"key_press ENTER"
+						}
+					}
+				}
+			}
+			"button_B"
+			{
+				"activators"
+				{
+					"FullPress"
+					{
+						"bindings"
+						{
+							"binding"		"key_press ESCAPE"
+						}
+					}
+				}
+			}
+			"button_X"
+			{
+				"activators"
+				{
+					"FullPress"
+					{
+						"bindings"
+						{
+							"binding"		"key_press SPACE"
+						}
+					}
+				}
+			}
+			"button_Y"
+			{
+				"activators"
+				{
+					"FullPress"
+					{
+						"bindings"
+						{
+							"binding"		"key_press F4"
+						}
+					}
+				}
+			}
+		}
+	}
+	"group"
+	{
+		"id"		"2"
+		"mode"		"dpad"
+		"inputs"
+		{
+			"dpad_north"
+			{
+				"activators"
+				{
+					"FullPress"
+					{
+						"bindings"
+						{
+							"binding"		"key_press UP_ARROW"
+						}
+					}
+				}
+			}
+			"dpad_south"
+			{
+				"activators"
+				{
+					"FullPress"
+					{
+						"bindings"
+						{
+							"binding"		"key_press DOWN_ARROW"
+						}
+					}
+				}
+			}
+			"dpad_west"
+			{
+				"activators"
+				{
+					"FullPress"
+					{
+						"bindings"
+						{
+							"binding"		"key_press LEFT_ARROW"
+						}
+					}
+				}
+			}
+			"dpad_east"
+			{
+				"activators"
+				{
+					"FullPress"
+					{
+						"bindings"
+						{
+							"binding"		"key_press RIGHT_ARROW"
+						}
+					}
+				}
+			}
+		}
+	}
+	"group"
+	{
+		"id"		"3"
+		"mode"		"switches"
+		"inputs"
+		{
+			"left_bumper"
+			{
+				"activators"
+				{
+					"FullPress"
+					{
+						"bindings"
+						{
+							"binding"		"key_press F1"
+						}
+					}
+				}
+			}
+			"right_bumper"
+			{
+				"activators"
+				{
+					"FullPress"
+					{
+						"bindings"
+						{
+							"binding"		"key_press F2"
+						}
+					}
+				}
+			}
+			"button_escape"
+			{
+				"activators"
+				{
+					"FullPress"
+					{
+						"bindings"
+						{
+							"binding"		"key_press ESCAPE"
+						}
+					}
+				}
+			}
+			"button_menu"
+			{
+				"activators"
+				{
+					"FullPress"
+					{
+						"bindings"
+						{
+							"binding"		"key_press ENTER"
+						}
+					}
+				}
+			}
+		}
+	}
+	"preset"
+	{
+		"id"		"0"
+		"name"		"Default"
+		"group_source_bindings"
+		{
+			"1"		"button_diamond active"
+			"2"		"dpad active"
+			"3"		"switch active"
+		}
+	}
+}
